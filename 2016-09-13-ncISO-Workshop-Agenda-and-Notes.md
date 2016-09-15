@@ -1,6 +1,6 @@
 Sept 13th, 10am PDT/1pm EDT  - 1pm PDT/4 pm EDT (as needed)
 
-Attending: Kevin O’Brien ([@kevin-obrien](/kevin-obrien)), Eugene Burger ([@eugeneburger](/eugeneburger)), Bob Simons ([@BobSimons](/BobSimons)), Kyle Wilcox ([@kwilcox](/kwilcox)), Luke Campbell([@lukecampbell](/lukecampbell)), Roland Schweitzer ([@noaaroland](/noaaroland)), Sean Arms ([@lesserwhirls](/lesserwhirls)), Ethan Davis ([@edavis](ethanrd)), Rich Signell ([@rsignell-usgs](/rsignell-usgs)), Dave Neufeld ([@geoneubie](/geoneubie)), Yuanjie Li
+Attending: Kevin O’Brien ([@kevin-obrien](/kevin-obrien)), Eugene Burger ([@eugeneburger](/eugeneburger)), Bob Simons ([@BobSimons](/BobSimons)), Kyle Wilcox ([@kwilcox](/kwilcox)), Luke Campbell([@lukecampbell](/lukecampbell)), Roland Schweitzer ([@noaaroland](/noaaroland)), Sean Arms ([@lesserwhirls](/lesserwhirls)), Ethan Davis ([@ethanrd](ethanrd)), Rich Signell ([@rsignell-usgs](/rsignell-usgs)), Dave Neufeld ([@geoneubie](/geoneubie)), Yuanjie Li
 
 #Agenda topics:
 
